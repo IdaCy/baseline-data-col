@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+hackathon-seed.sql
+time-horizons-manifest.json
+*.sqlite
+*.db
+.supabase/
+supabase/.branches/
+supabase/.temp/
