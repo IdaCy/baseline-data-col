@@ -1,13 +1,13 @@
 # Baseline Data Collection
 
-This repo is a standalone copy of the human baselining data collection site and Supabase backend.
+human baselining data collection site with Supabase backend
 
 ## Layout
 
-- `hackathon/` contains the static frontend.
-- `hackathon-backend/` contains the Supabase migrations, Edge Functions, and manifest/seed scripts.
+- `hackathon/` contains the static frontend
+- `hackathon-backend/` contains the Supabase migrations, Edge Functions, and manifest/seed scripts
 
-## Setup Summary
+## Setup
 
 1. Create a Supabase project.
 2. Copy `hackathon-backend/.env.example` into your shell or Supabase secrets and fill in the placeholders.
@@ -18,4 +18,3 @@ This repo is a standalone copy of the human baselining data collection site and 
 7. Fill in `hackathon/hackathon-config.js` with the public Supabase URL and anon key.
 8. Publish `hackathon/` as static files, for example with GitHub Pages.
 
-Do not commit service-role keys, private task data, answer keys outside generated seed SQL, or event participant lists unless the repository is private and intended to contain them.
